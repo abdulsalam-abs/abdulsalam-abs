@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Abdul Salam 👋</h1>
+<h1 align="center">Hi, I'm Abdul Salam</h1>
 
 <p align="center">
   Just a curious guy learning different things, solving problems, and building things.
@@ -11,9 +11,9 @@
 </p>
 
 <ul>
-  <li>🏋️ I go to the gym</li>
-  <li>🍳 I can cook</li>
-  <li>➗ I do maths</li>
+  <li>I go to the gym</li>
+  <li>I can cook</li>
+  <li>I do maths</li>
 </ul>
 
 <h2>Connect</h2>
