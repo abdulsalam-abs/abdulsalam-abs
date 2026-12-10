@@ -22,11 +22,11 @@ I enjoy exploring new ideas, working through problems, and turning what I learn 
 ### [OrbitLab](https://github.com/abs-coding/orbitlab)
 A 2D simulation of the solar system, built in C++.
 
-## GitHub streak
+## GitHub contributions
 
 <p align="center">
   <a href="https://github.com/abs-coding">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=abs-coding&theme=dark&hide_border=true" alt="GitHub streak stats for Abdul Salam" />
+    <img src="https://ghchart.rshah.org/39d353/abs-coding" alt="GitHub contribution graph for Abdul Salam" />
   </a>
 </p>
 
